@@ -1,4 +1,5 @@
 *.mp4
+*.part
 Executable/cookies.txt
 Executable/youtube-dl.exe
 Project/build/classes/main/*.*

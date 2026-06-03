@@ -16,9 +16,12 @@ A Java Swing GUI front-end for [youtube-dl](https://github.com/ytdl-org/youtube-
 - Requires `youtube-dl.exe` placed alongside the application
 
 ## Setup
-1. Download [youtube-dl.exe](https://github.com/ytdl-org/youtube-dl/releases) and place it in the same folder as the JavaYTD executable
-2. Run the executable from `Executable/`
-3. Paste a URL, pick a format, and download
+1. Download [yt-dlp.exe](https://github.com/yt-dlp/yt-dlp/releases) (the modern successor to youtube-dl) and rename it to `youtube-dl.exe`
+2. Place it in the same folder as the JavaYTD executable (`Executable/`)
+3. Run `Executable/JavaYTD.exe`
+4. Paste a URL, pick a format, and download
+
+> **Note:** The original [youtube-dl](https://github.com/ytdl-org/youtube-dl) still works but is less actively maintained. yt-dlp is the recommended drop-in replacement.
 
 ## Tech
 - Java (Swing / Nimbus L&F)
