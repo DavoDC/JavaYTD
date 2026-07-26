@@ -513,7 +513,7 @@ public class GUI extends JFrame {
         // Open supported sites URL
         String sites;
         sites = "https://github.com/ytdl-org/youtube-dl/";
-        sites += "blob/master/docs/supportedsites.md";
+        sites += "blob/main/docs/supportedsites.md";
         code.openURL(sites);
     }//GEN-LAST:event_sitesMenuClick
 
@@ -526,7 +526,7 @@ public class GUI extends JFrame {
         // Open readme URL
         String readme;
         readme = "https://github.com/ytdl-org/youtube-dl/";
-        readme += "blob/master/README.md";
+        readme += "blob/main/README.md";
         code.openURL(readme);
     }//GEN-LAST:event_readmeMenuMouseClicked
 

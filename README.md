@@ -6,7 +6,7 @@
 
 A Java Swing GUI front-end for [youtube-dl](https://github.com/ytdl-org/youtube-dl) - download YouTube videos and audio without touching the command line.
 
-![Preview](https://github.com/DavoDC/JavaYTD/blob/master/Preview.png)
+![Preview](https://github.com/DavoDC/JavaYTD/blob/main/Preview.png)
 
 ## Features
 - Paste a YouTube URL and download with one click
